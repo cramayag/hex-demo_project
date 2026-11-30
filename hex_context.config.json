@@ -1,0 +1,18 @@
+{
+"version": 1,
+"workspaceContext": "context/hex.md",
+"guides": [
+{
+"path": "context/guides/**/*.md"
+}
+],
+"evals": [
+{
+"path": "evals/**/*.yaml"
+}
+],
+"settings": {
+"strictFrontmatter": true,
+"maxGuideLengthLines": 200
+}
+}
